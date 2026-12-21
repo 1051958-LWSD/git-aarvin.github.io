@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aarvin Roshin</title>
+<meta name="claude:search" content="A minimal personal portfolio page: a short paragraph of text at the top left introducing a high school student who designs and engineers software and studies piano and violin, followed by a grid of rounded project thumbnails that link out. Set entirely in the Allo typeface, dark by default with a light mode. Resembles a simple personal landing page or link-in-bio site.">
+<link rel="stylesheet" href="index.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<main>
+<!-- Line breaks and spacing set with Good Rag (goodrag.design, MIT, Jean Chen) for three column widths: 520px, 311px and 256px; plain text below 320px. -->
+<p>
+<span class="v l"><strong><span class="f" style="letter-spacing: 0.36px; word-spacing: 0.921px;">Aarvin&nbsp;Roshin</span></strong><span class="f" style="letter-spacing: 0.36px; word-spacing: 0.921px;"> is a junior at Redmond High School, near</span><br><span class="f" style="letter-spacing: 0.098px; word-spacing: 0.25px;">Seattle. As an individual, he designs and engineers efficient</span><br><span class="f" style="letter-spacing: 0.109px; word-spacing: 0.278px;">and respectful <a data-tip="github.com" href="https://github.com/git-aarvin" target="_blank" rel="noopener noreferrer">software</a>. He also studies classical music for</span><br><span class="f" style="letter-spacing: 0px; word-spacing: 0px;">the <a data-tip="tatiana-pianostudio.squarespace.com" href="https://tatiana-pianostudio.squarespace.com" target="_blank" rel="noopener noreferrer">piano</a> and <a data-tip="instagram.com" href="https://www.instagram.com/rhs.strings" target="_blank" rel="noopener noreferrer">violin</a>.</span></span>
+<span class="v m"><strong><span class="f" style="letter-spacing: -0.138px; word-spacing: -0.352px;">Aarvin&nbsp;Roshin</span></strong><span class="f" style="letter-spacing: -0.138px; word-spacing: -0.352px;"> is a junior at Redmond</span><br><span class="f" style="letter-spacing: 0.36px; word-spacing: 0.921px;">High School, near Seattle. As an</span><br><span class="f" style="letter-spacing: -0.131px; word-spacing: -0.335px;">individual, he designs and engineers</span><br><span class="f" style="letter-spacing: -0.141px; word-spacing: -0.36px;">efficient and respectful <a data-tip="github.com" href="https://github.com/git-aarvin" target="_blank" rel="noopener noreferrer">software</a>. He</span><br><span class="f" style="letter-spacing: 0.151px; word-spacing: 0.385px;">also studies classical music for the</span><br><span class="f" style="letter-spacing: 0px; word-spacing: 0px;"><a data-tip="tatiana-pianostudio.squarespace.com" href="https://tatiana-pianostudio.squarespace.com" target="_blank" rel="noopener noreferrer">piano</a> and <a data-tip="instagram.com" href="https://www.instagram.com/rhs.strings" target="_blank" rel="noopener noreferrer">violin</a>.</span></span>
+<span class="v s"><strong><span class="f" style="letter-spacing: 0.36px; word-spacing: 0.921px;">Aarvin&nbsp;Roshin</span></strong><span class="f" style="letter-spacing: 0.36px; word-spacing: 0.921px;"> is a junior at</span><br><span class="f" style="letter-spacing: 0.36px; word-spacing: 0.921px;">Redmond High School, near</span><br><span class="f" style="letter-spacing: 0.36px; word-spacing: 0.921px;">Seattle. As an individual, he</span><br><span class="f" style="letter-spacing: -0.305px; word-spacing: -0.779px;">designs and engineers efficient</span><br><span class="f" style="letter-spacing: 0.36px; word-spacing: 0.921px;">and respectful <a data-tip="github.com" href="https://github.com/git-aarvin" target="_blank" rel="noopener noreferrer">software</a>. He</span><br><span class="f" style="letter-spacing: 0.36px; word-spacing: 0.921px;">also studies classical music</span><br><span class="f" style="letter-spacing: 0px; word-spacing: 0px;">for the <a data-tip="tatiana-pianostudio.squarespace.com" href="https://tatiana-pianostudio.squarespace.com" target="_blank" rel="noopener noreferrer">piano</a> and <a data-tip="instagram.com" href="https://www.instagram.com/rhs.strings" target="_blank" rel="noopener noreferrer">violin</a>.</span></span>
+<span class="v p"><strong>Aarvin&nbsp;Roshin</strong> is a junior at Redmond High School, near Seattle. As an individual, he designs and engineers efficient and respectful <a data-tip="github.com" href="https://github.com/git-aarvin" target="_blank" rel="noopener noreferrer">software</a>. He also studies classical music for the <a data-tip="tatiana-pianostudio.squarespace.com" href="https://tatiana-pianostudio.squarespace.com" target="_blank" rel="noopener noreferrer">piano</a> and <a data-tip="instagram.com" href="https://www.instagram.com/rhs.strings" target="_blank" rel="noopener noreferrer">violin</a>.</span>
+</p>
+
+<ul class="grid">
+  <li><a href="https://git-aarvin.github.io/mei" target="_blank" rel="noopener noreferrer"><img src="img/mei.webp" width="2048" height="1536" alt="The Models Engineering Index 2.2 combines various high-quality evaluations to accurately assess language models’ engineering performance." loading="lazy"><span class="pill" aria-hidden="true">git-aarvin.github.io<span class="arrow">↗</span></span></a></li>
+  <li class="end" tabindex="0" role="img" aria-label="More projects are coming :)"><span class="stars">***</span><span class="tip" aria-hidden="true">More projects are coming :)</span></li>
+</ul>
+</main>
+<script>
+  for (const img of document.querySelectorAll('.grid img')) {
+    const done = () => img.classList.add('loaded');
+    if (img.complete) done();
+    else {
+      img.addEventListener('load', done, { once: true });
+      img.addEventListener('error', done, { once: true });
+    }
+  }
+</script>
+</body>
+</html>
