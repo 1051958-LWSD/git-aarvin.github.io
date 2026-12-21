@@ -1,0 +1,1 @@
+Full-resolution WEBPs, please.
