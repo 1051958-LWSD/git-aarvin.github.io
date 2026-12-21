@@ -170,16 +170,21 @@ strong {
 	margin: 32px 0 0;
 	max-width: 760px;
 	padding: 0;
+	position: relative;
 	user-select: none;
 }
 .grid a {
+	--card-bg: #fff;
 	aspect-ratio: 4 / 3;
-	background: #fff;
+	background: var(--card-bg);
 	border-radius: 4px;
 	display: block;
 	outline: none;
 	overflow: hidden;
 	position: relative;
+}
+.grid a.dark {
+	--card-bg: #000;
 }
 .grid a .pill {
 	align-items: center;
@@ -213,7 +218,7 @@ strong {
 }
 .grid img {
 	-webkit-user-drag: none;
-	background: #fff;
+	background: var(--card-bg);
 	display: block;
 	height: 100%;
 	object-fit: cover;
@@ -281,11 +286,24 @@ strong {
 	.grid .end {
 		justify-items: start;
 	}
+	.grid .end:nth-child(odd) {
+		bottom: 0;
+		height: calc((100% - 12px) * .375);
+		left: calc(100% + 12px);
+		position: absolute;
+		width: 0;
+	}
 	.grid .end .tip {
 		left: 30px;
 		margin-top: 0;
 		top: 50%;
 		transform: translateY(-50%) translateX(-2px);
+	}
+	.grid .end:nth-child(odd) .tip {
+		left: auto;
+		right: 22px;
+		transform: translateY(-50%) translateX(2px);
+		z-index: 2;
 	}
 	.grid .end .stars:hover + .tip, .grid .end:focus-visible .tip {
 		transform: translateY(-50%);
