@@ -8,9 +8,9 @@
 :root {
 	--bg: #000;
 	--fg: #fff;
-	--pill-arrow: #737373;
-	--pill-bg: #fff;
-	--pill-fg: #0b0b0b;
+	--pill-arrow: #9b9b9b;
+	--pill-bg: #222;
+	--pill-fg: #fff;
 	--sel: rgba(128, 128, 128, .35);
 	--text: #9b9b9b;
 	--tip-bg: #222;
@@ -22,9 +22,6 @@
 	:root {
 		--bg: #f6f6f6;
 		--fg: #0b0b0b;
-		--pill-arrow: #9b9b9b;
-		--pill-bg: #222;
-		--pill-fg: #fff;
 		--text: #5a5a5a;
 		--tip-bg: #fff;
 		--ul: #a6a6a6;
@@ -48,13 +45,14 @@ body {
 	min-height: 100vh;
 	min-height: 100dvh;
 	padding: 32px;
+	padding-bottom: calc(32px + env(safe-area-inset-bottom));
 	text-rendering: optimizeLegibility;
 }
 body::after {
-	background: linear-gradient(to bottom, transparent, var(--bg));
-	bottom: 0;
+	background: linear-gradient(to bottom, transparent, var(--bg) 80px);
+	bottom: calc(-1 * max(env(safe-area-inset-bottom, 0px), 120px));
 	content: "";
-	height: 80px;
+	height: calc(80px + max(env(safe-area-inset-bottom, 0px), 120px));
 	left: 0;
 	pointer-events: none;
 	position: fixed;
@@ -106,9 +104,6 @@ p a[data-tip^="tatiana"]::after {
 }
 p a[data-tip^="tatiana"]:hover::after, p a[data-tip^="tatiana"]:focus-visible::after {
 	transform: translateY(0);
-}
-.v.s a[data-tip^="tatiana"]::after {
-	left: -76px;
 }
 .v.p a[data-tip^="tatiana"]::after {
 	left: -16px;
