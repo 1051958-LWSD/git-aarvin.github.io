@@ -48,20 +48,9 @@ body {
 	padding-bottom: calc(32px + env(safe-area-inset-bottom));
 	text-rendering: optimizeLegibility;
 }
-body::before {
-	background-color: var(--bg);
-	bottom: 0;
-	content: "";
-	height: max(env(safe-area-inset-bottom, 0px), 12px);
-	left: 0;
-	pointer-events: none;
-	position: fixed;
-	right: 0;
-	z-index: 2;
-}
 body::after {
 	background: linear-gradient(to bottom, transparent, var(--bg));
-	bottom: calc(max(env(safe-area-inset-bottom, 0px), 12px) - 1px);
+	bottom: 0;
 	content: "";
 	height: 80px;
 	left: 0;
@@ -69,6 +58,11 @@ body::after {
 	position: fixed;
 	right: 0;
 	z-index: 1;
+}
+@media (pointer: coarse) {
+	body::after {
+		display: none;
+	}
 }
 p {
 	margin: 0;
