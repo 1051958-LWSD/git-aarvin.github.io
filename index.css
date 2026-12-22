@@ -49,10 +49,10 @@ body {
 	text-rendering: optimizeLegibility;
 }
 body::after {
-	background: linear-gradient(to bottom, transparent, var(--bg) 80px);
-	bottom: calc(-1 * max(env(safe-area-inset-bottom, 0px), 120px));
+	background: linear-gradient(to bottom, transparent, var(--bg) 80px, var(--bg));
+	bottom: 0;
 	content: "";
-	height: calc(80px + max(env(safe-area-inset-bottom, 0px), 120px));
+	height: calc(80px + env(safe-area-inset-bottom, 0px));
 	left: 0;
 	pointer-events: none;
 	position: fixed;
@@ -306,6 +306,31 @@ strong {
 	.grid .end .stars {
 		padding-left: 0;
 		transform: translateX(-19px) rotate(90deg);
+	}
+}
+@media (pointer: coarse) {
+	p a::after,
+	.grid a .pill,
+	.grid .end .tip {
+		display: none;
+	}
+	p a:hover,
+	p a:focus-visible {
+		color: inherit;
+		text-decoration-color: var(--ul);
+	}
+	.grid a:hover img,
+	.grid a:focus-visible img {
+		filter: none;
+		opacity: 1;
+	}
+	.js .grid a:hover img,
+	.js .grid a:focus-visible img {
+		opacity: 0;
+	}
+	.js .grid a:hover img.loaded,
+	.js .grid a:focus-visible img.loaded {
+		opacity: 1;
 	}
 }
 @media (prefers-reduced-motion: reduce) {
