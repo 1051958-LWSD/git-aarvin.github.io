@@ -52,7 +52,7 @@ body::before {
 	background-color: var(--bg);
 	bottom: 0;
 	content: "";
-	height: max(env(safe-area-inset-bottom, 0px), 3px);
+	height: max(env(safe-area-inset-bottom, 0px), 12px);
 	left: 0;
 	pointer-events: none;
 	position: fixed;
@@ -61,7 +61,7 @@ body::before {
 }
 body::after {
 	background: linear-gradient(to bottom, transparent, var(--bg));
-	bottom: calc(max(env(safe-area-inset-bottom, 0px), 3px) - 1px);
+	bottom: calc(max(env(safe-area-inset-bottom, 0px), 12px) - 1px);
 	content: "";
 	height: 80px;
 	left: 0;
